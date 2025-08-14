@@ -12,8 +12,8 @@ export const Menu: React.FC = () => {
     const theme = useTheme();
     return (
     <Box>
-        <AppBar>
-            <Toolbar sx={{flexGrow:1}}>
+        <AppBar position='fixed'> 
+            <Toolbar sx={{flexGrow:1, width:'100%'}} >
                 <Box sx={{display: 'flex', flexGrow: 1, maxWidth: 'sm',justifyItems: 'left', gap: '16px'}}>
                     <Button variant='text' className='menu-button' href='/home'>
                         <Typography variant='button' color={theme.palette.text.primary} >
