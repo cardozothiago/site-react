@@ -5,7 +5,8 @@ import {
     Typography,
     Paper,
 } from '@mui/material';
-import { Menu } from '../../Components/menu';
+import { Menu } from '../../Components/Menu/menu';
+import { Footer } from '../../Components/Footer/footer';
 
 export const About: React.FC = () => {
 
@@ -21,6 +22,7 @@ export const About: React.FC = () => {
         </Paper>
         </Box>
     </Container>
+    <Footer />
     </>
     );
 }
